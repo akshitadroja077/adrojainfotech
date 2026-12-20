@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ludo Fire - Official Website</title>
+    <title>Adroja Infotech - Mobile Games & Apps Studio</title>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-BBN0S6GYMC"></script>
@@ -14,10 +14,10 @@
         gtag('js', new Date());
         gtag('config', 'G-BBN0S6GYMC');
     </script>
-    
+
     <!-- Instagram Bio Click Track & Redirect Logic -->
     <script>
-        window.addEventListener('DOMContentLoaded', (event) => {
+        window.addEventListener('DOMContentLoaded', () => {
             const params = new URLSearchParams(window.location.search);
             // Sirf tabhi redirect hoga jab link mein ?go=playstore hoga
             if (params.has('go')) {
@@ -36,26 +36,28 @@
 
     <!-- Google Search Console Verification Tag -->
     <meta name="google-site-verification" content="98lrXtcSggy_1L_t1bCBKSsQcB08O-iPMugOgiNPSjk" />
+
     <style>
-        /* Reset and Base Styles */
+        /* Reset & Base Styles */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         html {
-            scroll-padding-top: 100px;
+            scroll-padding-top: 90px;
             scroll-behavior: smooth;
         }
 
         body {
-            background-color: #0B1120;
+            background-color: #070B14;
             background-image:
-                linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-            background-size: 30px 30px;
+                radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.12), transparent 35%),
+                radial-gradient(circle at 85% 25%, rgba(255, 69, 0, 0.10), transparent 35%),
+                linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px;
             color: #F8FAFC;
             line-height: 1.6;
             font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -63,9 +65,9 @@
 
         /* Header / Navigation */
         header {
-            background-color: rgba(11, 17, 32, 0.95);
-            backdrop-filter: blur(8px);
-            padding: 20px 5%;
+            background-color: rgba(7, 11, 20, 0.92);
+            backdrop-filter: blur(10px);
+            padding: 18px 6%;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -76,161 +78,334 @@
         }
 
         .logo {
-            font-size: 24px;
+            font-size: 22px;
             font-weight: 800;
             color: #FFFFFF;
             text-transform: uppercase;
-            letter-spacing: 2px;
+            letter-spacing: 1.8px;
+            text-decoration: none;
         }
 
         .logo span {
-            color: #FF4500;
+            color: #38BDF8;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 22px;
         }
 
         nav a {
             color: #CBD5E1;
             text-decoration: none;
-            margin-left: 20px;
             font-weight: 600;
-            transition: color 0.3s;
-            text-transform: uppercase;
             font-size: 14px;
-            letter-spacing: 1px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            transition: color 0.25s;
         }
 
         nav a:hover {
-            color: #FFD700;
+            color: #38BDF8;
         }
 
         /* Hero Section */
         .hero {
-            padding: 80px 5%;
+            padding: 90px 6% 75px;
             text-align: center;
-            background: linear-gradient(rgba(11, 17, 32, 0.85), rgba(11, 17, 32, 0.95)), url('https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1000&q=80') no-repeat center/cover;
             border-bottom: 1px solid #1E293B;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            color: #7DD3FC;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
         }
 
         .hero h1 {
             font-size: 48px;
-            margin-bottom: 20px;
-            color: #FFFFFF;
             font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 18px;
+            color: #FFFFFF;
         }
 
         .hero h1 span {
-            color: #FF4500;
-            text-shadow: 0 0 15px rgba(255, 69, 0, 0.6);
+            background: linear-gradient(90deg, #38BDF8, #818CF8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
         .hero p {
             font-size: 18px;
             color: #94A3B8;
-            max-width: 600px;
-            margin: 0 auto 30px;
+            max-width: 650px;
+            margin: 0 auto 32px;
         }
 
-        /* Styled Google Play Button */
-        .download-btn {
-            display: inline-flex;
-            align-items: center;
-            background: linear-gradient(to right, #22C55E, #16A34A);
-            color: white;
-            padding: 12px 28px;
-            font-weight: bold;
-            text-decoration: none;
-            border-radius: 12px;
-            transition: transform 0.2s, box-shadow 0.2s;
-            text-align: left;
-            box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
-        }
-
-        .download-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(34, 197, 94, 0.4);
-        }
-
-        .download-btn img {
-            width: 32px;
-            height: 32px;
-            margin-right: 12px;
-            filter: brightness(0) invert(1);
-        }
-
-        .btn-text {
+        .hero-actions {
             display: flex;
-            flex-direction: column;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
         }
 
-        .btn-text .subtext {
-            font-size: 10px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: rgba(255, 255, 255, 0.9);
-        }
-
-        .btn-text .maintext {
-            font-size: 18px;
+        .btn-primary {
+            background: linear-gradient(135deg, #2563EB, #38BDF8);
+            color: #FFFFFF;
+            padding: 13px 28px;
+            border-radius: 12px;
+            text-decoration: none;
             font-weight: 700;
+            font-size: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 6px 20px rgba(37, 99, 235, 0.35);
         }
 
-        /* Main Content Container */
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(56, 189, 248, 0.45);
+        }
+
+        .btn-secondary {
+            background-color: #131B2F;
+            border: 1px solid #334155;
+            color: #E2E8F0;
+            padding: 13px 28px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            transition: border-color 0.2s, transform 0.2s;
+        }
+
+        .btn-secondary:hover {
+            border-color: #38BDF8;
+            transform: translateY(-2px);
+        }
+
+        /* Main Container */
         .container {
-            max-width: 1000px;
+            max-width: 1100px;
             margin: 0 auto;
             padding: 60px 20px;
         }
 
         section {
-            margin-bottom: 60px;
-            background-color: #131B2F;
+            margin-bottom: 50px;
+            background-color: #0F172A;
             padding: 40px;
             border-radius: 20px;
             border: 1px solid #1E293B;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
         }
 
         section h2 {
-            color: #FFD700;
-            margin-bottom: 30px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
+            color: #F8FAFC;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 10px;
             text-align: center;
+            letter-spacing: 0.5px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #94A3B8;
+            max-width: 600px;
+            margin: 0 auto 35px;
+            font-size: 15px;
+        }
+
+        /* Games Grid */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .game-card {
+            background: linear-gradient(180deg, #131D33 0%, #0D1425 100%);
+            border: 1px solid #26324A;
+            border-radius: 18px;
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s, border-color 0.25s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .game-card.ludo:hover {
+            border-color: rgba(255, 69, 0, 0.65);
+        }
+
+        .game-card.arrow:hover {
+            border-color: rgba(56, 189, 248, 0.65);
+        }
+
+        .game-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .game-icon {
+            width: 58px;
+            height: 58px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+
+        .ludo .game-icon {
+            background: linear-gradient(135deg, #FF4500, #F59E0B);
+        }
+
+        .arrow .game-icon {
+            background: linear-gradient(135deg, #0284C7, #38BDF8);
+        }
+
+        .game-tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            margin-bottom: 4px;
+        }
+
+        .tag-live {
+            background: rgba(34, 197, 94, 0.15);
+            color: #4ADE80;
+            border: 1px solid rgba(34, 197, 94, 0.35);
+        }
+
+        .tag-soon {
+            background: rgba(56, 189, 248, 0.15);
+            color: #7DD3FC;
+            border: 1px solid rgba(56, 189, 248, 0.35);
+        }
+
+        .game-card h3 {
+            font-size: 24px;
+            font-weight: 800;
+            color: #FFFFFF;
+        }
+
+        .game-desc {
+            color: #CBD5E1;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .game-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+
+        .game-features li {
+            color: #94A3B8;
+            font-size: 14px;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .game-features li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #38BDF8;
             font-weight: 800;
         }
 
-        /* Features Grid */
+        .ludo .game-features li::before {
+            color: #FB923C;
+        }
+
+        /* Google Play Button */
+        .play-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px 22px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            transition: transform 0.2s, opacity 0.2s;
+            width: 100%;
+        }
+
+        .play-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .play-btn-green {
+            background: linear-gradient(90deg, #22C55E, #16A34A);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(34, 197, 94, 0.3);
+        }
+
+        .play-btn-blue {
+            background: linear-gradient(90deg, #0284C7, #2563EB);
+            color: #FFFFFF;
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+        }
+
+        .play-btn img {
+            width: 22px;
+            height: 22px;
+            filter: brightness(0) invert(1);
+        }
+
+        /* About / Why Us Grid */
         .features-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 20px;
         }
 
         .feature-card {
-            background-color: #1E293B;
-            padding: 25px 20px;
-            border-radius: 16px;
+            background-color: #131D33;
+            padding: 24px 20px;
+            border-radius: 14px;
+            border: 1px solid #26324A;
             text-align: center;
-            border: 1px solid #334155;
-            transition: transform 0.3s;
-        }
-
-        .feature-card:hover {
-            transform: translateY(-5px);
-            border-color: #475569;
         }
 
         .feature-card h3 {
-            color: #FF4500;
-            margin-bottom: 12px;
-            font-size: 20px;
+            color: #38BDF8;
+            font-size: 18px;
+            margin-bottom: 8px;
         }
 
         .feature-card p {
-            color: #CBD5E1;
-            font-size: 15px;
+            color: #94A3B8;
+            font-size: 14px;
         }
 
-        /* Privacy Policy Styles */
+        /* Legal / Policy Styles */
         .policy-text {
             color: #94A3B8;
             font-size: 15px;
@@ -238,80 +413,94 @@
         }
 
         .policy-text h3 {
-            margin: 25px 0 10px;
+            margin: 22px 0 8px;
             color: #F8FAFC;
-            font-size: 18px;
+            font-size: 17px;
+        }
+
+        .policy-text ul {
+            margin-left: 22px;
+            margin-bottom: 12px;
+            color: #CBD5E1;
+        }
+
+        .policy-text a {
+            color: #38BDF8;
+            text-decoration: underline;
         }
 
         /* Contact Form */
         .contact-form {
             display: flex;
             flex-direction: column;
-            gap: 16px;
-            max-width: 500px;
+            gap: 14px;
+            max-width: 520px;
             margin: 0 auto;
         }
 
         .contact-form input,
         .contact-form textarea {
             width: 100%;
-            padding: 14px;
-            background-color: #1E293B;
+            padding: 13px 15px;
+            background-color: #131D33;
             border: 1px solid #334155;
             border-radius: 12px;
-            color: white;
-            font-size: 16px;
-            transition: border-color 0.3s;
-        }
-
-        .contact-form input::placeholder,
-        .contact-form textarea::placeholder {
-            color: #64748B;
+            color: #FFFFFF;
+            font-size: 15px;
         }
 
         .contact-form input:focus,
         .contact-form textarea:focus {
-            border-color: #8B5CF6;
             outline: none;
-            background-color: #172033;
+            border-color: #38BDF8;
         }
 
         .submit-btn {
-            background: linear-gradient(to right, #8B5CF6, #C084FC);
-            color: white;
+            background: linear-gradient(90deg, #2563EB, #38BDF8);
+            color: #FFFFFF;
             border: none;
-            padding: 16px;
+            padding: 14px;
             border-radius: 12px;
-            font-weight: 800;
-            font-size: 16px;
+            font-weight: 700;
+            font-size: 15px;
             text-transform: uppercase;
-            letter-spacing: 1px;
+            letter-spacing: 0.8px;
             cursor: pointer;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
-            margin-top: 10px;
+            transition: transform 0.2s;
         }
 
         .submit-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.5);
         }
 
-        /* Footer & Social Icons */
+        .contact-email {
+            text-align: center;
+            margin-top: 20px;
+            color: #94A3B8;
+            font-size: 14px;
+        }
+
+        .contact-email a {
+            color: #38BDF8;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Footer */
         footer {
             text-align: center;
-            padding: 40px 30px;
-            background-color: #070B14;
+            padding: 36px 20px;
+            background-color: #04070D;
             color: #64748B;
             font-size: 14px;
             border-top: 1px solid #1E293B;
         }
 
         .social-icons {
-            margin-bottom: 20px;
+            margin-bottom: 16px;
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 16px;
         }
 
         .social-icons a {
@@ -319,117 +508,45 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            width: 45px;
-            height: 45px;
+            width: 42px;
+            height: 42px;
             border-radius: 50%;
-            background-color: #1E293B;
-            transition: all 0.3s ease;
+            background-color: #131D33;
+            border: 1px solid #26324A;
+            transition: all 0.25s ease;
         }
 
         .social-icons a:hover {
-            color: #FFF;
+            color: #FFFFFF;
             background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-color: transparent;
             transform: translateY(-3px);
-            box-shadow: 0 5px 15px rgba(220, 39, 67, 0.4);
         }
 
-        /* Responsive Design */
-        @media (max-width: 992px) {
-            .hero {
-                padding: 60px 5%;
-            }
-
-            .container {
-                padding: 40px 15px;
-            }
-        }
-
+        /* Responsive */
         @media (max-width: 768px) {
             header {
                 flex-direction: column;
-                gap: 15px;
-                padding: 15px 5%;
+                gap: 12px;
+                padding: 14px 5%;
             }
 
             nav {
-                display: flex;
                 flex-wrap: wrap;
                 justify-content: center;
-                gap: 10px;
-            }
-
-            nav a {
-                margin: 0;
-                font-size: 14px;
+                gap: 14px;
             }
 
             .hero {
-                padding: 50px 5%;
+                padding: 60px 5% 50px;
             }
 
             .hero h1 {
-                font-size: 36px;
-            }
-
-            .hero p {
-                font-size: 16px;
-                margin-bottom: 25px;
+                font-size: 34px;
             }
 
             section {
-                padding: 25px 20px;
-                margin-bottom: 40px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header {
-                padding: 10px 5%;
-            }
-
-            .logo {
-                font-size: 20px;
-            }
-
-            nav a {
-                font-size: 13px;
-                margin: 0 5px;
-            }
-
-            .hero h1 {
-                font-size: 28px;
-            }
-
-            .hero p {
-                font-size: 14px;
-            }
-
-            .download-btn {
-                padding: 8px 16px;
-            }
-
-            .download-btn img {
-                width: 24px;
-                height: 24px;
-                margin-right: 8px;
-            }
-
-            .btn-text .maintext {
-                font-size: 16px;
-            }
-
-            .features-grid {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                padding: 20px 15px;
-            }
-
-            .contact-form input,
-            .contact-form textarea {
-                font-size: 14px;
-                padding: 10px;
+                padding: 26px 20px;
             }
         }
     </style>
@@ -437,53 +554,102 @@
 
 <body>
 
-    <!-- Header / Navigation -->
+    <!-- Header -->
     <header>
-        <div class="logo">Ludo <span>Fire</span></div>
+        <a href="#home" class="logo">Adroja <span>Infotech</span></a>
         <nav>
-            <a href="#home">Home</a>
-            <a href="#features">Features</a>
-            <a href="#privacy">Privacy Policy</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#terms">Terms</a>
             <a href="#support">Support</a>
         </nav>
     </header>
 
     <!-- Hero Section -->
     <div class="hero" id="home">
-        <h1>Roll the Dice with <span>Ludo Fire</span></h1>
-        <p>Experience the ultimate, fast-paced Ludo game with players worldwide. Stunning graphics, smooth gameplay, and
-            fiery matches await you!</p>
-
-        <!-- Google Play Store Link Applied Here -->
-        <a href="https://play.google.com/store/apps/details?id=com.akshit.ludofire&pcampaignid=web_share"
-            target="_blank" class="download-btn">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg"
-                alt="Google Play Icon">
-            <div class="btn-text">
-                <span class="subtext">Get it on</span>
-                <span class="maintext">Google Play</span>
-            </div>
-        </a>
+        <div class="hero-badge">Official Game Studio</div>
+        <h1>Building Fun & Smart<br><span>Mobile Games</span></h1>
+        <p>Welcome to Adroja Infotech. We create fast, clean, and engaging Android games loved by players worldwide — from classic board action to brain-teasing logic puzzles.</p>
+        <div class="hero-actions">
+            <a href="#games" class="btn-primary">Explore Our Games</a>
+            <a href="#support" class="btn-secondary">Contact Support</a>
+        </div>
     </div>
 
-    <!-- Main Content Area -->
     <div class="container">
 
-        <!-- Features Section -->
-        <section id="features">
-            <h2>Game Features</h2>
+        <!-- Our Games Section -->
+        <section id="games">
+            <h2>Our Games</h2>
+            <p class="section-subtitle">Discover our published and upcoming titles crafted for smooth gameplay and endless fun.</p>
+
+            <div class="games-grid">
+                <!-- Game 1: Ludo Fire -->
+                <div class="game-card ludo">
+                    <div>
+                        <div class="game-header">
+                            <div class="game-icon">🎲</div>
+                            <div>
+                                <span class="game-tag tag-live">Live on Play Store</span>
+                                <h3>Ludo Fire</h3>
+                            </div>
+                        </div>
+                        <p class="game-desc">Experience fast-paced Ludo matches with smooth animations, private rooms, and fair random dice rolls anytime you play.</p>
+                        <ul class="game-features">
+                            <li>Quick & action-packed Ludo matches</li>
+                            <li>Play with friends & family in private rooms</li>
+                            <li>Fair, certified random dice gameplay</li>
+                        </ul>
+                    </div>
+                    <a href="https://play.google.com/store/apps/details?id=com.akshit.ludofire&pcampaignid=web_share"
+                       target="_blank" class="play-btn play-btn-green">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Play_Arrow_logo.svg" alt="Google Play">
+                        Get Ludo Fire on Google Play
+                    </a>
+                </div>
+
+                <!-- Game 2: Arrow Move -->
+                <div class="game-card arrow">
+                    <div>
+                        <div class="game-header">
+                            <div class="game-icon">↗️</div>
+                            <div>
+                                <span class="game-tag tag-soon">Launching Soon</span>
+                                <h3>Arrow Move</h3>
+                            </div>
+                        </div>
+                        <p class="game-desc">A minimalist, brain-teasing arrow maze puzzle game. Tap the right arrows, untangle the grid, and clear hundreds of handcrafted logic levels.</p>
+                        <ul class="game-features">
+                            <li>Hundreds of progressive logic puzzle levels</li>
+                            <li>Clean UI with relaxing & smart gameplay</li>
+                            <li>Hints & smooth tap-to-clear mechanics</li>
+                        </ul>
+                    </div>
+                    <!-- Jab Arrow Move Play Store par live ho jaye, yahan uska exact package ID link paste karein -->
+                    <a href="#support" class="play-btn play-btn-blue">
+                        Notify Me / Coming Soon
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Why Us Section -->
+        <section id="about">
+            <h2>About Adroja Infotech</h2>
+            <p class="section-subtitle">Based in Surat, India, we focus on lightweight performance, clean design, and player-first mobile experiences.</p>
             <div class="features-grid">
                 <div class="feature-card">
-                    <h3>🔥 Fast Matches</h3>
-                    <p>No more long waits. Enjoy quick, action-packed Ludo sessions anytime.</p>
+                    <h3>⚡ Fast & Lightweight</h3>
+                    <p>Optimized builds that load quickly and run smoothly across a wide range of Android devices.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>👥 Play with Friends</h3>
-                    <p>Create private rooms and challenge your friends and family instantly.</p>
+                    <h3>🎨 Clean Design</h3>
+                    <p>Simple, intuitive interfaces crafted so players can jump straight into the fun without clutter.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>🛡️ Fair Play</h3>
-                    <p>100% secure, certified random dice rolls for an honest gaming experience.</p>
+                    <h3>🔒 Safe & Reliable</h3>
+                    <p>Transparent policies, regular updates, and responsive developer support for all our apps.</p>
                 </div>
             </div>
         </section>
@@ -492,92 +658,92 @@
         <section id="privacy">
             <h2>Privacy Policy</h2>
             <div class="policy-text">
-                <p>Last updated: June 2026</p>
-                <p><strong>Ludo Fire</strong> is developed by <strong>Adroja Infotech</strong>.<br>
-                    We respect your privacy and are committed to protecting your information.</p>
+                <p>Last updated: December 2026</p>
+                <p>This Privacy Policy applies to mobile games and applications developed by <strong>Adroja Infotech</strong>, including <strong>Ludo Fire</strong> and <strong>Arrow Move</strong>.</p>
 
                 <h3>1. Information We Collect</h3>
-                <p>We do not directly collect any personally identifiable information from users.</p>
-                <p>However, the app may collect limited information automatically for functionality and advertising
-                    purposes, including:</p>
-                <ul style="margin-left: 20px; margin-bottom: 15px; color: #c0c0c5;">
-                    <li>Device information (such as device model, operating system version)</li>
-                    <li>Advertising ID (used by Google AdMob and Unity Ads for showing ads)</li>
+                <p>We do not directly collect personally identifiable information from users. However, our apps may collect limited non-personal data automatically for app functionality, analytics, and advertising purposes, such as:</p>
+                <ul>
+                    <li>Device information (device model, operating system version)</li>
+                    <li>Advertising ID (used by ad and mediation partners to serve and measure ads)</li>
+                    <li>Anonymous usage and crash/performance analytics</li>
                 </ul>
 
-                <h3>2. How We Use Information</h3>
-                <p>The collected information is used to:</p>
-                <ul style="margin-left: 20px; margin-bottom: 15px; color: #c0c0c5;">
-                    <li>Provide and maintain the game experience</li>
-                    <li>Display personalized or non-personalized advertisements via Google AdMob and Unity Ads</li>
-                    <li>Improve app performance and fix bugs</li>
-                </ul>
-
-                <h3>3. Third-Party Services</h3>
-                <p>Ludo Fire uses third-party services that may collect information used to identify you. These services
-                    include:</p>
-                <ul style="margin-left: 20px; margin-bottom: 15px; color: #c0c0c5;">
-                    <li>Google Play Services</li>
+                <h3>2. Third-Party Services</h3>
+                <p>Our apps use third-party SDKs that may collect information used to identify your device:</p>
+                <ul>
+                    <li>Google Play Services &amp; Google Analytics</li>
                     <li>Google AdMob</li>
-                    <li>Unity Ads</li>
+                    <li>Unity Ads / Unity LevelPlay</li>
                 </ul>
-                <p>You can learn more about their privacy policies here:</p>
-                <ul style="margin-left: 20px; margin-bottom: 15px; color: #c0c0c5;">
-                    <li><a href="https://policies.google.com/privacy" target="_blank"
-                            style="color: #ff4500; text-decoration: underline;">Google Privacy Policy</a></li>
-                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank"
-                            style="color: #ff4500; text-decoration: underline;">Unity Privacy Policy</a></li>
-                </ul>
+                <p>Learn more about their policies:
+                    <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a> |
+                    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank">Unity Privacy Policy</a>
+                </p>
 
-                <h3>4. Children’s Privacy</h3>
-                <p>Ludo Fire does not knowingly collect any personal information from children under the age of 13. If
-                    you believe that your child has provided personal information, please contact us and we will take
-                    appropriate action.</p>
+                <h3>3. Children’s Privacy</h3>
+                <p>Our apps do not knowingly collect personal information from children under the age of 13. If you believe a child has shared personal data with us, please contact us for immediate removal.</p>
 
-                <h3>5. Changes to This Privacy Policy</h3>
-                <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically
-                    for any changes.</p>
+                <h3>4. Data Retention &amp; Control</h3>
+                <p>We do not host personal user accounts on our servers. You can reset or limit your Advertising ID anytime via your Android device settings.</p>
 
-                <h3>6. Data Retention & Deletion</h3>
-                <p>We do not host user data. For any data collected by third-party SDKs, users can manage their privacy
-                    via device settings (Reset Advertising ID). For any queries, contact us at the email below.</p>
+                <h3>5. Contact</h3>
+                <p>For any privacy-related questions, reach out to: <a href="mailto:akshitadroja12@gmail.com">akshitadroja12@gmail.com</a></p>
+            </div>
+        </section>
 
-                <h3>7. Contact Us</h3>
-                <p>If you have any questions about this Privacy Policy, please contact us at:<br>
-                    📧 <a href="mailto:akshitadroja12@gmail.com"
-                        style="color: #ff4500; text-decoration: none;">akshitadroja12@gmail.com</a></p>
+        <!-- Terms of Service Section -->
+        <section id="terms">
+            <h2>Terms of Service</h2>
+            <div class="policy-text">
+                <p>Last updated: December 2026</p>
+                <p>By downloading or using any game published by <strong>Adroja Infotech</strong> (including <strong>Ludo Fire</strong> and <strong>Arrow Move</strong>), you agree to these Terms of Service.</p>
+
+                <h3>1. License &amp; Fair Use</h3>
+                <p>We grant you a personal, non-exclusive, non-transferable license to play our games for personal entertainment. You agree not to modify, reverse-engineer, exploit, or misuse the apps or their services.</p>
+
+                <h3>2. Advertisements &amp; Updates</h3>
+                <p>Our free games may display advertisements served by third-party networks. We may update, modify, or discontinue features or apps at any time to improve gameplay and security.</p>
+
+                <h3>3. Intellectual Property</h3>
+                <p>All game designs, graphics, branding, and content belong to Adroja Infotech and may not be copied or redistributed without permission.</p>
+
+                <h3>4. Limitation of Liability</h3>
+                <p>Our games are provided "as is" without warranties of any kind. Adroja Infotech is not liable for any indirect or incidental damages arising from the use of our apps.</p>
+
+                <h3>5. Contact</h3>
+                <p>Questions about these terms? Email us at <a href="mailto:akshitadroja12@gmail.com">akshitadroja12@gmail.com</a></p>
             </div>
         </section>
 
         <!-- Support / Contact Section -->
         <section id="support">
-            <h2>Support & Contact Us</h2>
-            <p>Having trouble with the game or have a suggestion? Fill out the form below, and our support team will get
-                fire-cracking on it!</p>
+            <h2>Support &amp; Contact Us</h2>
+            <p class="section-subtitle">Need help with Ludo Fire, Arrow Move, or have a business inquiry? Send us a message.</p>
 
-            <form class="contact-form" action="#" method="POST">
+            <form class="contact-form" action="mailto:akshitadroja12@gmail.com" method="POST" enctype="text/plain">
                 <input type="text" name="name" placeholder="Your Name" required>
                 <input type="email" name="email" placeholder="Your Email Address" required>
-                <textarea name="message" rows="5" placeholder="Describe your issue or feedback..." required></textarea>
+                <textarea name="message" rows="5" placeholder="Describe your issue, feedback, or inquiry..." required></textarea>
                 <button type="submit" class="submit-btn">Send Message</button>
             </form>
+            <p class="contact-email">Or email directly: <a href="mailto:akshitadroja12@gmail.com">akshitadroja12@gmail.com</a></p>
         </section>
 
     </div>
 
     <!-- Footer -->
     <footer>
-        <!-- Instagram Social Icon -->
         <div class="social-icons">
             <a href="https://www.instagram.com/ludofiregame?stkn=YnQ3bmN0NGU4YmZi" target="_blank" aria-label="Follow us on Instagram">
-                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                     <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                 </svg>
             </a>
         </div>
-        <p>&copy; 2026 Ludo Fire. All Rights Reserved. | Developed by Akshit Adroja</p>
+        <p>&copy; 2026 Adroja Infotech. All Rights Reserved. | Developed by Akshit Adroja</p>
     </footer>
 
 </body>
